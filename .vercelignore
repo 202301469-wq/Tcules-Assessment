@@ -1,0 +1,10 @@
+.venv
+.env*
+*.log
+.test-output
+**/__pycache__
+tests
+supabase
+dist
+.git
+node_modules
